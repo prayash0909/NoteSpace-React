@@ -131,7 +131,7 @@ export default function MarkdownEditor({
   };
 
   return (
-    <div className="flex min-h-[500px] flex-col">
+    <div className="flex min-h-31.25 flex-col">
       <div className="mb-4 flex flex-wrap items-center justify-between gap-3 border-b border-slate-200 pb-3 dark:border-slate-700">
         <div>
           <h2 className="font-semibold">Markdown Editor</h2>
@@ -287,7 +287,7 @@ export default function MarkdownEditor({
             placeholder={
               "# Start writing...\n\n**Bold text**\n\n- First item\n- Second item"
             }
-            className="min-h-[400px] w-full flex-1 resize-y rounded-xl border border-slate-200 bg-white p-4 font-mono text-sm leading-7 outline-none focus:border-indigo-500 dark:border-slate-700 dark:bg-[#191c23]"
+            className="min-h-100 w-full flex-1 resize-y rounded-xl border border-slate-200 bg-white p-4 font-mono text-sm leading-7 outline-none focus:border-indigo-500 dark:border-slate-700 dark:bg-[#191c23]"
           />
         </div>
 
@@ -297,7 +297,7 @@ export default function MarkdownEditor({
               Live Preview
             </label>
 
-            <div className="prose prose-slate min-h-[400px] max-w-none overflow-auto rounded-xl border border-slate-200 bg-white p-5 dark:prose-invert dark:border-slate-700 dark:bg-[#191c23]">
+            <div className="prose prose-slate min-h-100 max-w-none overflow-auto rounded-xl border border-slate-200 bg-white p-5 dark:prose-invert dark:border-slate-700 dark:bg-[#191c23]">
               <ReactMarkdown
                 remarkPlugins={[remarkGfm]}
                 rehypePlugins={[rehypeSanitize]}
